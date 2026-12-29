@@ -1,0 +1,124 @@
+/**
+ * @name Kana Arima Glass
+ * @author RipMita
+ * @version 1.0.0
+ * @description Fond Kana Arima avec transparence et voile sombre global
+ */
+
+body {
+    background-image: url("https://raw.githubusercontent.com/RipMita/discord-assets/main/kana-bg.jpg") !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+}
+
+/* Voile sombre léger global devant tout (sans bloquer les clics) */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.22);
+    pointer-events: none;
+    z-index: 9999;
+}
+
+:root,
+.theme-dark,
+.theme-light {
+    --background: none !important;
+    --background-base-lowest: transparent !important;
+    --background-base-lower: transparent !important;
+    --background-base-low: transparent !important;
+    --background-surface-high: transparent !important;
+    --background-surface-higher: transparent !important;
+    --background-surface-highest: transparent !important;
+    --background-primary: transparent !important;
+    --background-secondary: transparent !important;
+    --background-secondary-alt: transparent !important;
+    --background-tertiary: transparent !important;
+    --background-floating: rgba(10, 10, 14, 0.75) !important;
+    --bg-overlay-chat: transparent !important;
+    --bg-overlay-home: transparent !important;
+}
+
+/* Couches globales + appMount moderne */
+#app-mount,
+[class*="appMount_"],
+[class*="app_"],
+[class*="bg_"],
+[class*="layers_"],
+[class*="layer_"],
+[class*="base_"],
+[class*="page_"],
+[class*="chat_"],
+[class*="content_"],
+[class*="theme-"] {
+    background-color: transparent !important;
+    background: transparent !important;
+}
+
+/* Zone d'appel / vidéo / stream */
+[class*="callContainer_"],
+[class*="callContainer_"] > div,
+[class*="call_"],
+[class*="videoGrid_"],
+[class*="stage_"],
+[class*="stream_"],
+[class*="tile_"],
+[class*="tile_"] > div,
+[class*="participantsWrapper_"],
+[class*="callControls_"],
+[class*="bottomControls_"],
+[class*="overlay_"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+}
+
+/* Liste d'amis / DM, colonne membres et panneaux latéraux */
+aside,
+[class*="privateChannels_"],
+[class*="privateChannels_"] *,
+[class*="membersWrap_"],
+[class*="membersWrap_"] *,
+[class*="members_"],
+[class*="member_"],
+[class*="participants_"],
+[class*="participants_"] *,
+[class*="userPanel_"],
+[class*="profilePanel_"],
+[class*="sidebar_"],
+[class*="guilds_"],
+[class*="searchBar_"],
+[class*="searchBar_"] *,
+[class*="titleBar_"],
+[class*="headerBar_"],
+[class*="form_"] {
+    background: transparent !important;
+    background-color: transparent !important;
+    background-image: none !important;
+    box-shadow: none !important;
+}
+
+/* Voile léger uniquement sur le chat pour garder les messages lisibles */
+[class*="chatContent_"] {
+    background: rgba(10, 10, 14, 0.25) !important;
+    box-shadow: none !important;
+}
+
+/* Panneau vocal en bas */
+[class*="panels_"] {
+    background: rgba(10, 10, 14, 0.35) !important;
+    box-shadow: none !important;
+}
+
+/* Paramètres laissés transparents */
+[class*="standardSidebarView_"],
+[class*="contentRegion_"],
+[class*="contentRegionScroller_"],
+[class*="sidebarRegion_"],
+[class*="sidebarRegionScroller_"] {
+    background: transparent !important;
+    background-color: transparent !important;
+}
